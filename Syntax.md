@@ -84,4 +84,30 @@ By default(on front matter):
 > :Author src=github, date={{date}}
 ```
 
-More can be found on [`https://connect-platform.github.io/coding-blog-plugin/`](https://connect-platform.github.io/coding-blog-plugin/)
+***
+
+# Buttons
+
+They look like:
+
+```markdown
+> :Buttons
+> > :CopyButton <!--copy button only for code blocks-->
+> > :Button label=GitHub, url=https://github.com/coder-lg
+```
+Like so.
+
+***
+
+# DarkLight Component(wip)
+
+Add beginnning here
+
+Add code here
+
+Add `***` here
+
+***
+
+# More can be found on [`https://connect-platform.github.io/coding-blog-plugin/`](https://connect-platform.github.io/coding-blog-plugin/)
+
