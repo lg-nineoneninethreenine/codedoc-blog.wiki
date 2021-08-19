@@ -22,7 +22,7 @@
     Steps:
         1. Go to [`coding.blog`](https://coding.blog)
         2. Search for `Prospective Creators`
-        3. Put a domain and email. Eg: email: youremail@domain.com
+        3. Put a domain and email. Eg: email: youremail@domain.com;
                                        Domain: choice.coding.blog
           Replace `choice` with your choice.
         4. Ask @loreanvictor by making an issue in `coding-blog` repo.
