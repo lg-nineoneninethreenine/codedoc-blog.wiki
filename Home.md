@@ -1,0 +1,1 @@
+Hey there reader! This is actually a wiki to help you(including me) on syntax, plugins, configurations, and more. Feel free to correct mistakes/help here too!
